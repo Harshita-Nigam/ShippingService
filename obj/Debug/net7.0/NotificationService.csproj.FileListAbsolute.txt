@@ -1,0 +1,10 @@
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/NotificationService.csproj.AssemblyReference.cache
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/NotificationService.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/NotificationService.AssemblyInfoInputs.cache
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/NotificationService.AssemblyInfo.cs
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/NotificationService.csproj.CoreCompileInputs.cache
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/KafkaConsumer.MvcApplicationPartsAssemblyInfo.cs
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/KafkaConsumer.MvcApplicationPartsAssemblyInfo.cache
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/KafkaConsumer.dll
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/refint/KafkaConsumer.dll
+/Users/harshitanigam/Projects/KafkaConsumer/KafkaConsumer/obj/Debug/net7.0/KafkaConsumer.pdb
